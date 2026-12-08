@@ -1,0 +1,14 @@
+http:
+  routers:
+    backend:
+      rule: "Host(`localhost`) && PathPrefix(`/api`)"
+      entryPoints:
+        - web
+      service: backend-service
+      priority: 100
+
+  services:
+    backend-service:
+      loadBalancer:
+        servers:
+          - url: "http://emp-backend:8080"

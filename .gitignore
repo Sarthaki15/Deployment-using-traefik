@@ -11,8 +11,7 @@ npm-debug.log*
 # Secrets and local config
 .env
 .env.*
-!.env.example
-!frontend/.env.example
+db.env
 application-local.properties
 application-prod.properties
 
