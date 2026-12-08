@@ -1,0 +1,27 @@
+# Build output
+backend/target/
+*.jar
+*.class
+*.log
+hs_err_pid*
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+application-local.properties
+application-prod.properties
+
+# IDEs and OS
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
